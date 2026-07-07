@@ -1,0 +1,10 @@
+# React / Node
+node_modules/
+dist/
+.env.local
+
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
